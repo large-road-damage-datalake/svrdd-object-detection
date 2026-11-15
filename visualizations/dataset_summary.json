@@ -2,10 +2,23 @@
   "total_images": 8000,
   "total_annotations": 20804,
   "total_classes": 7,
+  "annotated_images": 8000,
+  "annotation_coverage": 1.0,
+  "image_resolution_histogram": {
+    "1024x1024": 8000
+  },
+  "resolution_details": [
+    {
+      "resolution": "1024x1024",
+      "count": 8000
+    }
+  ],
   "splits_breakdown": {
     "chaoyang": {
       "images": 2000,
       "annotations": 3983,
+      "annotated_images": 2000,
+      "annotation_coverage": 1.0,
       "classes": {
         "Transverse Patch": 364,
         "Longitudinal Patch": 734,
@@ -14,11 +27,16 @@
         "Manhole Cover": 578,
         "Pothole": 55,
         "Alligator Crack": 428
+      },
+      "image_resolution_histogram": {
+        "1024x1024": 2000
       }
     },
     "dongcheng": {
       "images": 1000,
       "annotations": 2879,
+      "annotated_images": 1000,
+      "annotation_coverage": 1.0,
       "classes": {
         "Longitudinal Crack": 731,
         "Manhole Cover": 654,
@@ -27,11 +45,16 @@
         "Alligator Crack": 95,
         "Pothole": 20,
         "Longitudinal Patch": 557
+      },
+      "image_resolution_histogram": {
+        "1024x1024": 1000
       }
     },
     "fengtai": {
       "images": 2000,
       "annotations": 5636,
+      "annotated_images": 2000,
+      "annotation_coverage": 1.0,
       "classes": {
         "Transverse Patch": 908,
         "Manhole Cover": 715,
@@ -40,11 +63,16 @@
         "Transverse Crack": 848,
         "Alligator Crack": 763,
         "Pothole": 665
+      },
+      "image_resolution_histogram": {
+        "1024x1024": 2000
       }
     },
     "haidian": {
       "images": 2000,
       "annotations": 5913,
+      "annotated_images": 2000,
+      "annotation_coverage": 1.0,
       "classes": {
         "Transverse Crack": 1153,
         "Alligator Crack": 378,
@@ -53,11 +81,16 @@
         "Longitudinal Patch": 1447,
         "Manhole Cover": 896,
         "Pothole": 173
+      },
+      "image_resolution_histogram": {
+        "1024x1024": 2000
       }
     },
     "xicheng": {
       "images": 1000,
       "annotations": 2393,
+      "annotated_images": 1000,
+      "annotation_coverage": 1.0,
       "classes": {
         "Longitudinal Patch": 505,
         "Manhole Cover": 496,
@@ -66,6 +99,9 @@
         "Transverse Crack": 311,
         "Alligator Crack": 64,
         "Pothole": 5
+      },
+      "image_resolution_histogram": {
+        "1024x1024": 1000
       }
     }
   }
