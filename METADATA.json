@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v1",
+    "label_taxonomy_version": "road_damage_v2",
     "region_scope": {
       "type": "administrative_region",
       "default": "all",
@@ -81,7 +81,7 @@
         {
           "id": 4,
           "name": "Manhole Cover",
-          "canonical_name": "context.street_inventory",
+          "canonical_name": "context.manhole",
           "description": "SVRDD class: Manhole Cover",
           "color": "#A43DC5",
           "instances": 3339
@@ -117,24 +117,28 @@
     "version": "road_damage_v2",
     "classes": [
       {
-        "canonical_name": "context.street_inventory",
-        "display_name": "Manhole Cover",
+        "canonical_name": "context.manhole",
+        "display_name": "Manhole",
         "damage_family": "context_non_damage",
-        "damage_subtype": "street_inventory",
+        "damage_subtype": "manhole",
         "role": "context",
-        "semantic_role": "non_road_context",
+        "semantic_role": "road_feature",
         "training_role": "context",
         "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
-          "Manhole Cover"
+          "manhole",
+          "Manhole",
+          "manhole cover",
+          "Manhole Cover",
+          "manhole_cover"
         ],
         "source_labels": [
           "Manhole Cover"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -157,7 +161,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -173,15 +177,14 @@
         "aliases": [
           "longitudinal",
           "Longitudinal crack",
-          "Lane Longitudinal Crack",
-          "Sealed Longitudinal Crack"
+          "Lane Longitudinal Crack"
         ],
         "source_labels": [
           "Longitudinal Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -197,16 +200,14 @@
         "aliases": [
           "transverse",
           "Transverse crack",
-          "Transvers Crack",
-          "Sealed Transvers Cracks",
-          "Sealed Transverse Crack"
+          "Transvers Crack"
         ],
         "source_labels": [
           "Transverse Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -227,7 +228,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -251,7 +252,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
