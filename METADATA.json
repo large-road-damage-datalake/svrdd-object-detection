@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1",
+    "label_taxonomy_version": "road_damage_v2.2",
     "region_scope": {
       "type": "administrative_region",
       "default": "all",
@@ -57,64 +57,89 @@
         {
           "id": 1,
           "name": "Alligator Crack",
-          "canonical_name": "crack.alligator",
           "description": "SVRDD class: Alligator Crack",
           "color": "#294F71",
-          "instances": 1728
+          "canonical_name": "crack.alligator",
+          "instances": 1728,
+          "source_values": [
+            "Alligator Crack"
+          ]
         },
         {
           "id": 2,
           "name": "Longitudinal Crack",
-          "canonical_name": "crack.longitudinal",
           "description": "SVRDD class: Longitudinal Crack",
           "color": "#529EE2",
-          "instances": 4665
+          "canonical_name": "crack.longitudinal",
+          "instances": 4665,
+          "source_values": [
+            "Longitudinal Crack"
+          ]
         },
         {
           "id": 3,
           "name": "Longitudinal Patch",
-          "canonical_name": "repair.general",
           "description": "SVRDD class: Longitudinal Patch",
           "color": "#7BED54",
-          "instances": 4128
+          "canonical_name": "repair.general",
+          "instances": 4128,
+          "source_values": [
+            "Longitudinal Patch"
+          ]
         },
         {
           "id": 4,
           "name": "Manhole Cover",
-          "canonical_name": "context.manhole",
           "description": "SVRDD class: Manhole Cover",
           "color": "#A43DC5",
-          "instances": 3339
+          "canonical_name": "context.manhole",
+          "instances": 3339,
+          "source_values": [
+            "Manhole Cover"
+          ]
         },
         {
           "id": 5,
           "name": "Pothole",
-          "canonical_name": "pothole",
           "description": "SVRDD class: Pothole",
           "color": "#CD8C37",
-          "instances": 918
+          "canonical_name": "pothole",
+          "instances": 918,
+          "source_values": [
+            "Pothole"
+          ]
         },
         {
           "id": 6,
           "name": "Transverse Crack",
-          "canonical_name": "crack.transverse",
           "description": "SVRDD class: Transverse Crack",
           "color": "#F6DBA8",
-          "instances": 3404
+          "canonical_name": "crack.transverse",
+          "instances": 3404,
+          "source_values": [
+            "Transverse Crack"
+          ]
         },
         {
           "id": 7,
           "name": "Transverse Patch",
-          "canonical_name": "repair.general",
           "description": "SVRDD class: Transverse Patch",
           "color": "#202B1A",
-          "instances": 2622
+          "canonical_name": "repair.general",
+          "instances": 2622,
+          "source_values": [
+            "Transverse Patch"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "label_name",
+        "note": "Each object is labelled by a class name in the source annotation files; source_values lists the exact names used."
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "context.manhole",
@@ -124,21 +149,18 @@
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "dataset_specific",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "manhole",
           "Manhole",
-          "manhole cover",
-          "Manhole Cover",
-          "manhole_cover"
+          "Manhole Cover"
         ],
         "source_labels": [
           "Manhole Cover"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
         "description": "Manhole or utility access cover set in the road surface."
       },
@@ -153,16 +175,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "alligator",
-          "Alligator crack",
-          "Aligator Crack"
+          "Alligator Crack"
         ],
         "source_labels": [
           "Alligator Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
@@ -177,16 +197,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "longitudinal",
-          "Longitudinal crack",
-          "Lane Longitudinal Crack"
+          "Longitudinal Crack"
         ],
         "source_labels": [
           "Longitudinal Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack running roughly parallel to the road centreline."
       },
@@ -201,16 +219,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "transverse",
-          "Transverse crack",
-          "Transvers Crack"
+          "Transverse Crack"
         ],
         "source_labels": [
           "Transverse Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack running roughly perpendicular to the road centreline."
       },
@@ -225,14 +241,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "Pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       },
@@ -257,9 +273,10 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "lossy",
         "mapping_confidence": "high",
-        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type.",
+        "mapping_note": "Merges distinct source labels into one class: Longitudinal Patch, Transverse Patch."
       }
     ],
     "damage_types": [
