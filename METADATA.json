@@ -139,7 +139,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Manhole or utility access cover set in the road surface."
       },
       {
         "canonical_name": "crack.alligator",
@@ -162,7 +163,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
       {
         "canonical_name": "crack.longitudinal",
@@ -185,7 +187,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly parallel to the road centreline."
       },
       {
         "canonical_name": "crack.transverse",
@@ -208,7 +211,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly perpendicular to the road centreline."
       },
       {
         "canonical_name": "pothole",
@@ -229,7 +233,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       },
       {
         "canonical_name": "repair.general",
@@ -253,7 +258,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       }
     ],
     "damage_types": [
