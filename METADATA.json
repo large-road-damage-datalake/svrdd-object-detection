@@ -4,7 +4,7 @@
     "id": "svrdd-object-detection",
     "name": "SVRDD",
     "short_name": "svrdd-od",
-    "description": "Object detection packaging of SVRDD (Street View Road Damage Dataset), a Beijing city road-surface benchmark with region-wise imagery annotated in VOC and YOLO formats. Imagery originates from Baidu Maps and its use is subject to the Baidu Maps Open Platform Terms of Service.",
+    "description": "SVRDD (Street View Road Damage Dataset) is a road-surface benchmark of Beijing street-view images, organised by district and annotated in VOC and YOLO formats. Imagery originates from Baidu Maps and its use is subject to the Baidu Maps Open Platform Terms of Service.",
     "year": 2024
   },
   "project_context": {
