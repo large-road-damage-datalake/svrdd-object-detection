@@ -361,6 +361,14 @@
     ],
     "n_images_in_annotated_splits": 8000
   },
+  "image_overlap": {
+    "n_unique_images": 8000,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [],
+    "duplicate_files": 0,
+    "reused_by": []
+  },
   "geographic_coverage": {
     "countries": [
       {
