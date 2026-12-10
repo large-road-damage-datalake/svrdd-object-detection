@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c5_Longitudinal_Crack-Longitudinal_Patch-Manhole_Cover.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121901261037372612L_1295502300_483094500.jpg",
+      "source": "09002200121901261037372612L_1295502300_483094500.jpg",
       "classes": [
         "Longitudinal Crack",
         "Longitudinal Patch",
@@ -28,7 +28,7 @@
     },
     {
       "file": "sample_02_c2_Longitudinal_Patch-Manhole_Cover.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200011602031543212452Q_1295354200_482020300.jpg",
+      "source": "09002200011602031543212452Q_1295354200_482020300.jpg",
       "classes": [
         "Longitudinal Patch",
         "Manhole Cover"
@@ -51,7 +51,7 @@
     },
     {
       "file": "sample_03_c1_Longitudinal_Patch.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121902071138252172L_1295218800_482556700.jpg",
+      "source": "09002200121902071138252172L_1295218800_482556700.jpg",
       "classes": [
         "Longitudinal Patch"
       ],
@@ -73,7 +73,7 @@
     },
     {
       "file": "sample_04_c1_Alligator_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121904211214005602L_1295653900_483512600.jpg",
+      "source": "09002200121904211214005602L_1295653900_483512600.jpg",
       "classes": [
         "Alligator Crack"
       ],
@@ -95,7 +95,7 @@
     },
     {
       "file": "sample_05_c1_Longitudinal_Patch.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121901201401094602L_1295358700_482825500.jpg",
+      "source": "09002200121901201401094602L_1295358700_482825500.jpg",
       "classes": [
         "Longitudinal Patch"
       ],
@@ -117,7 +117,7 @@
     },
     {
       "file": "sample_06_c1_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121901311401399592L_1295208000_482289800.jpg",
+      "source": "09002200121901311401399592L_1295208000_482289800.jpg",
       "classes": [
         "Longitudinal Crack"
       ],
@@ -139,7 +139,7 @@
     },
     {
       "file": "sample_07_c2_Longitudinal_Crack-Transverse_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121902031148245462L_1295607800_483306000.jpg",
+      "source": "09002200121902031148245462L_1295607800_483306000.jpg",
       "classes": [
         "Longitudinal Crack",
         "Transverse Crack"
@@ -162,7 +162,7 @@
     },
     {
       "file": "sample_08_c2_Longitudinal_Patch-Transverse_Patch.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121901231629183152L_1295222500_482959800.jpg",
+      "source": "09002200121901231629183152L_1295222500_482959800.jpg",
       "classes": [
         "Longitudinal Patch",
         "Transverse Patch"
@@ -185,7 +185,7 @@
     },
     {
       "file": "sample_09_c1_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121901241041404582L_1295004100_482155700.jpg",
+      "source": "09002200121901241041404582L_1295004100_482155700.jpg",
       "classes": [
         "Longitudinal Crack"
       ],
@@ -207,7 +207,7 @@
     },
     {
       "file": "sample_10_c1_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Xicheng/JPEGImages\\09002200121901211205534692L_1295218600_482423500.jpg",
+      "source": "09002200121901211205534692L_1295218600_482423500.jpg",
       "classes": [
         "Longitudinal Crack"
       ],

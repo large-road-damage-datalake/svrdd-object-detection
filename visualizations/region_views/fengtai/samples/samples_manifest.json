@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c6_Longitudinal_Crack-Longitudinal_Patch-Manhole_Cover.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121902231245188538K_1294276400_481530200.jpg",
+      "source": "09002200121902231245188538K_1294276400_481530200.jpg",
       "classes": [
         "Longitudinal Crack",
         "Longitudinal Patch",
@@ -29,7 +29,7 @@
     },
     {
       "file": "sample_02_c1_Longitudinal_Patch.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121903050943352696D_1294818600_480591000.jpg",
+      "source": "09002200121903050943352696D_1294818600_480591000.jpg",
       "classes": [
         "Longitudinal Patch"
       ],
@@ -51,7 +51,7 @@
     },
     {
       "file": "sample_03_c2_Longitudinal_Crack-Pothole.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121707091000166089S_1294947700_482415700.jpg",
+      "source": "09002200121707091000166089S_1294947700_482415700.jpg",
       "classes": [
         "Longitudinal Crack",
         "Pothole"
@@ -74,7 +74,7 @@
     },
     {
       "file": "sample_04_c1_Alligator_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121902181449272948K_1294647800_481060600.jpg",
+      "source": "09002200121902181449272948K_1294647800_481060600.jpg",
       "classes": [
         "Alligator Crack"
       ],
@@ -96,7 +96,7 @@
     },
     {
       "file": "sample_05_c3_Longitudinal_Patch-Manhole_Cover-Transverse_Patch.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121707081435584012B_1294633900_481973100.jpg",
+      "source": "09002200121707081435584012B_1294633900_481973100.jpg",
       "classes": [
         "Longitudinal Patch",
         "Manhole Cover",
@@ -120,7 +120,7 @@
     },
     {
       "file": "sample_06_c3_Alligator_Crack-Pothole-Transverse_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121902241606575992K_1294909400_481295100.jpg",
+      "source": "09002200121902241606575992K_1294909400_481295100.jpg",
       "classes": [
         "Alligator Crack",
         "Pothole",
@@ -144,7 +144,7 @@
     },
     {
       "file": "sample_07_c2_Alligator_Crack-Transverse_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\0900220012200317165721018HJ_1294898300_480826700.jpg",
+      "source": "0900220012200317165721018HJ_1294898300_480826700.jpg",
       "classes": [
         "Alligator Crack",
         "Transverse Crack"
@@ -167,7 +167,7 @@
     },
     {
       "file": "sample_08_c1_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121902231451010832K_1295745500_481752200.jpg",
+      "source": "09002200121902231451010832K_1295745500_481752200.jpg",
       "classes": [
         "Longitudinal Crack"
       ],
@@ -189,7 +189,7 @@
     },
     {
       "file": "sample_09_c2_Longitudinal_Crack-Manhole_Cover.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121902221233073917F_1294771400_482193000.jpg",
+      "source": "09002200121902221233073917F_1294771400_482193000.jpg",
       "classes": [
         "Longitudinal Crack",
         "Manhole Cover"
@@ -212,7 +212,7 @@
     },
     {
       "file": "sample_10_c2_Longitudinal_Crack-Longitudinal_Patch.jpg",
-      "source": "D:/PhD/Datasets/object_detection/SVRDD/Fengtai/JPEGImages\\09002200121902180921285128K_1294823700_480708400.jpg",
+      "source": "09002200121902180921285128K_1294823700_480708400.jpg",
       "classes": [
         "Longitudinal Crack",
         "Longitudinal Patch"
